@@ -10,7 +10,7 @@ import { OdooConfig } from '../interfaces';
  */
 @Injectable()
 export class OdooConfigService {
-  constructor(private readonly configService: ConfigService) {}
+  constructor(private readonly configService: ConfigService) { }
 
   /**
    * Retrieves and validates Odoo configuration
